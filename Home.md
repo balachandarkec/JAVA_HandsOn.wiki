@@ -3,8 +3,10 @@ Write a program to read a number , calculate the sum of odd digits (values) pres
 given number.
 
 > Include a class UserMainCode with a static method checkSum which accepts a positive
-> integer . The return type should be 1 if the sum is odd . In case the sum is even return -1 as
-> output.
+> integer . The return type should be 1 if the sum is odd .
+> In case the sum is even return -1 as output.
+
+ > Refer the Code Template here : [TEMPLATE](https://github.com/balachandarkec/JAVA_HandsOn/wiki/Code_Template)
 
 > Create a class Main which would get the input as a positive integer and call the static
 > method checkSum present in the UserMainCode.
