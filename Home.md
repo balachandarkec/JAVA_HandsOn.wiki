@@ -9,14 +9,23 @@ given number.
 > Create a class Main which would get the input as a positive integer and call the static
 > method checkSum present in the UserMainCode.
 
-`Input and Output Format:`
-`Input consists of a positive integer n.`
-`Refer sample output for formatting specifications.`
+``Input and Output Format:``
+``Input consists of a positive integer n.``
+```Refer sample output for formatting specifications.`
+
+***
+
+
 `Sample Input 1:`
 `56895`
+
 `Sample Output 1:`
 `Sum of odd digits is odd.`
+
+***
+
 `Sample Input 2:`
 `84228`
+
 `Sample Output 2:`
 `Sum of odd digits is even.`
