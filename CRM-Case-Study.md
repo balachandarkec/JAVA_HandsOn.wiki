@@ -1,11 +1,13 @@
 # CRM CaseStudy
 
 Customer.txt
- id-name-email
+
+id-name-email
 101-vani-vani@vani.com
 102-mani-mani@vani.com
 
 Complaint.txt
+
 complaintID,description,status-customer-id
 
 
